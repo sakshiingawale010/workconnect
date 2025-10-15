@@ -1,0 +1,99 @@
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar shadow-sm">
+    <div class="container-fluid">
+        <!-- Brand -->
+        <a class="navbar-brand" routerLink="/">WorkConnect</a>
+
+        <!-- Toggler for mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar Links -->
+        <div class="collapse navbar-collapse" id="navbarNav" [ngSwitch]="usertype">
+            <ul class="navbar-nav ms-auto" *ngSwitchCase="'guest'">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/">🏠︎</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/abt">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/service">Service</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="loginDropdown" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        Login/Register
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" routerLink="/login">Login as a customer</a></li>
+                        <li><a class="dropdown-item" routerLink="/wl">Login as a worker</a></li>
+                        <li><a class="dropdown-item" routerLink="/register">Register</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/alogin">Admin Login</a>
+                </li>
+            </ul>
+
+            <ul class="navbar-nav ms-auto" *ngSwitchCase="'customer'">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/">🏠︎</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/abt">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/service">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/mybook">Mybooking</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/dash">Workers</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" (click)="clogout()">LogOut</a>
+                </li>
+            </ul>
+
+            <ul class="navbar-nav ms-auto" *ngSwitchCase="'admin'">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/">🏠︎</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/abt">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/viewprf">Customer Profile</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/dash">Worker Profile</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" (click)="alogout()">LogOut</a>
+                </li>
+            </ul>
+            <ul class="navbar-nav ms-auto" *ngSwitchCase="'worker'">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/">🏠︎</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/abt">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/service">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/viewbk">ViewBookings</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" (click)="wlogout()">LogOut</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

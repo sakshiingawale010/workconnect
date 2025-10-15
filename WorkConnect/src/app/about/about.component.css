@@ -1,0 +1,85 @@
+/* HERO SECTION */
+.about-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1600&q=80') no-repeat center center;
+    background-size: cover;
+}
+
+.about-hero h1 {
+    font-size: 3rem;
+}
+
+.about-hero p.lead {
+    font-size: 1.25rem;
+}
+
+/* WHO WE ARE */
+.who-we-are img {
+    transition: transform 0.3s ease;
+}
+
+.who-we-are img:hover {
+    transform: scale(1.05);
+}
+
+/* MISSION & VISION */
+.mission-vision i {
+    color: rgb(14, 52, 65);
+}
+
+.mission-vision .bg-white {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.mission-vision .bg-white:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* TEAM SECTION */
+.team-card img {
+    transition: transform 0.3s ease;
+}
+
+.team-card img:hover {
+    transform: scale(1.05);
+}
+
+.team-card h5 {
+    margin-top: 10px;
+}
+
+.team-card p {
+    font-size: 0.875rem;
+}
+
+/* RESPONSIVE ADJUSTMENTS */
+@media (max-width: 768px) {
+    .about-hero {
+        height: 40vh;
+    }
+
+    .about-hero h1 {
+        font-size: 2rem;
+    }
+
+    .mission-vision h2,
+    .team h2 {
+        font-size: 2rem;
+    }
+
+    .about-hero .btn-primary,
+    .text-center .btn-primary {
+        background-color: rgb(14, 52, 65);
+        border-color: rgb(14, 52, 65);
+        transition: background-color 0.3s, transform 0.3s;
+    }
+
+    .about-hero .btn-primary:hover,
+    .text-center .btn-primary:hover {
+        background-color: rgb(10, 40, 50);
+        transform: translateY(-2px);
+    }
+
+}

@@ -1,0 +1,23 @@
+<div class="login-box mx-auto mt-5">
+    <h3 class="text-center mb-4">Login</h3>
+    <form (ngSubmit)="submitdata()">
+        <div class="mb-3">
+            <label for="email" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="email" name="email" [(ngModel)]="cust.email">
+        </div>
+
+        <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" name="password" [(ngModel)]="cust.password">
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Login as a Customer</button>
+
+        <div class="text-center mt-3">
+            <p class="mb-0">
+                Don't have an account?
+                <a routerLink="/clogin" class="text-decoration-none">Register here</a>
+            </p>
+        </div>
+    </form>
+</div>

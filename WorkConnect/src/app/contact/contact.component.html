@@ -1,0 +1,41 @@
+<div class="login-box mx-auto mt-5">
+    <h3 class="text-center mb-4">Contact Us</h3>
+
+    <form (ngSubmit)="submitdata()">
+        <!-- Name -->
+        <div class="mb-3">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" placeholder="Enter your name" name="name" [(ngModel)]="cnt.name">
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Enter your email" name="email"
+                [(ngModel)]="cnt.email">
+        </div>
+
+        <!-- Subject -->
+        <div class="mb-3">
+            <label class="form-label">Subject</label>
+            <input type="text" class="form-control" placeholder="Enter subject" name="subject"
+                [(ngModel)]="cnt.subject">
+        </div>
+
+        <!-- Message -->
+        <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" placeholder="Enter your message" name="message"
+                [(ngModel)]="cnt.message"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success w-100">Send Message</button>
+
+        <div class="text-center mt-3">
+            <p class="mb-0">
+                Want to give feedback?
+                <a routerLink="/feed" class="text-decoration-none">Give Feedback</a>
+            </p>
+        </div>
+    </form>
+</div>

@@ -1,0 +1,11 @@
+<div class="row justify-content-evenly">
+
+    <div *ngFor="let w of work" class="card" style="width: 18rem;">
+        <img src="{{w.photo}}" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">{{w.name}}</h5>
+            <p class="card-text">{{w.category}}</p>
+            <a href="/booking" *ngIf="cemail!=null" class="btn btn-primary">BookNow</a>
+        </div>
+    </div>
+</div>

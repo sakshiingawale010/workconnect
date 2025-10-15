@@ -1,0 +1,37 @@
+.service-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-image img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.btn-maroon {
+    background-color: rgb(14, 52, 65);
+    color: #fff;
+    border: none;
+}
+
+.btn-maroon:hover {
+    background-color: rgb(14, 52, 65);
+    color: #fff;
+}
+
+.btn-outline-maroon {
+    color: rgb(14, 52, 65);
+    border: 2px solid rgb(14, 52, 65);
+    transition: 0.3s;
+}
+
+.btn-outline-maroon:hover {
+    background-color: rgb(14, 52, 65);
+    color: #fff;
+}

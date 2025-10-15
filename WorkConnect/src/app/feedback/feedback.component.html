@@ -1,0 +1,48 @@
+<div class="login-box mx-auto mt-5">
+    <h3 class="text-center mb-4">Give Feedback</h3>
+
+    <form (ngSubmit)="submitdata()">
+        <!-- Booking Reference -->
+        <div class="mb-3">
+            <label class="form-label">Booking ID</label>
+            <input type="number" class="form-control" placeholder="Enter your booking ID" name="booking_bookingid"
+                [(ngModel)]="fb.booking_bookingid">
+        </div>
+
+        <!-- Customer Name -->
+        <div class="mb-3">
+            <label class="form-label">Your Name</label>
+            <input type="text" class="form-control" placeholder="Enter your name" name="customer"
+                [(ngModel)]="fb.customer">
+        </div>
+
+        <!-- Comment -->
+        <div class="mb-3">
+            <label class="form-label">Comment</label>
+            <textarea class="form-control" rows="4" placeholder="Enter your feedback" name="comment"
+                [(ngModel)]="fb.comment"></textarea>
+        </div>
+
+        <!-- Rating -->
+        <div class="mb-3">
+            <label class="form-label">Rating</label>
+            <select class="form-select" name="rating" [(ngModel)]="fb.rating">
+                <option value="" disabled selected>Select rating</option>
+                <option value="1">1 - Very Poor</option>
+                <option value="2">2 - Poor</option>
+                <option value="3">3 - Average</option>
+                <option value="4">4 - Good</option>
+                <option value="5">5 - Excellent</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn btn-success w-100">Submit Feedback</button>
+
+        <div class="text-center mt-3">
+            <p class="mb-0">
+                Want to countact us?
+                <a routerLink="/con" class="text-decoration-none">Contact us</a>
+            </p>
+        </div>
+    </form>
+</div>

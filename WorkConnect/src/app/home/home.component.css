@@ -1,0 +1,58 @@
+/* Hero Section */
+.hero-deepteal {
+    background-color: rgb(14, 52, 65);
+    color: #fff;
+    padding: 100px 0;
+    position: relative;
+    text-align: center;
+}
+
+.hero-deepteal h1 {
+    font-size: 3rem;
+}
+
+.btn-deepteal {
+    background-color: rgb(14, 52, 65);
+    color: #fff;
+    border: none;
+}
+
+.btn-deepteal:hover {
+    background-color: rgb(22, 68, 82);
+    /* slightly lighter for hover */
+    color: #fff;
+}
+
+/* Category Cards */
+.category-card {
+    transition: transform 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+}
+
+.text-deepteal {
+    color: rgb(14, 52, 65) !important;
+}
+
+.btn-outline-deepteal {
+    color: rgb(14, 52, 65);
+    border: 1px solid rgb(14, 52, 65);
+}
+
+.btn-outline-deepteal:hover {
+    background-color: rgb(14, 52, 65);
+    color: #fff;
+    border-color: rgb(14, 52, 65);
+}
+
+/* Why Choose Section */
+.why-choose {
+    background-color: #f8f9fa;
+}
+
+.why-choose i {
+    font-size: 2.5rem;
+    color: rgb(14, 52, 65);
+}

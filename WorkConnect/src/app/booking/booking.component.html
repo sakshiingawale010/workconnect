@@ -1,0 +1,76 @@
+<div class="login-box mx-auto mt-5">
+    <h3 class="text-center mb-4">Booking Form</h3>
+
+    <form (ngSubmit)="submitdata()">
+        <!-- Worker Name -->
+        <div class="mb-3">
+            <label class="form-label">Worker Name</label>
+            <input type="text" class="form-control" name="workerName" [(ngModel)]="book.workerName">
+        </div>
+
+        <!-- Service -->
+        <div class="mb-3">
+            <label class="form-label">Service</label>
+            <select class="form-select" name="service" [(ngModel)]="book.service">
+                <option value="" disabled selected>Select Service</option>
+                <option value="Cleaning">Cleaning</option>
+                <option value="Electrician">Electrician</option>
+                <option value="Plumber">Plumber</option>
+                <option value="Mechanic">Mechanic</option>
+                <option value="Car Wash">Car Wash</option>
+                <option value="Driver">Driver</option>
+                <option value="Delivery Partner">Delivery Partner</option>
+                <option value="House Help">House Help</option>
+            </select>
+        </div>
+
+        <!-- Date -->
+        <div class="mb-3">
+            <label class="form-label">Date</label>
+            <input type="date" class="form-control" name="date" [(ngModel)]="book.date">
+        </div>
+
+        <!-- Time -->
+        <div class="mb-3">
+            <label class="form-label">Time</label>
+            <input type="time" class="form-control" name="time" [(ngModel)]="book.time">
+        </div>
+
+        <!-- Address -->
+        <div class="mb-3">
+            <label class="form-label">Address</label>
+            <input type="text" class="form-control" placeholder="Enter address" name="address"
+                [(ngModel)]="book.address">
+        </div>
+
+        <!-- Pin Code -->
+        <div class="mb-3">
+            <label class="form-label">Pin Code</label>
+            <input type="text" class="form-control" placeholder="Enter pin code" name="pinCode"
+                [(ngModel)]="book.pinCode">
+        </div>
+
+        <!-- Payment -->
+        <div class="mb-3">
+            <label class="form-label">Payment Method</label>
+            <select class="form-select" name="payment" [(ngModel)]="book.payment">
+                <option value="Cash" selected>Cash</option>
+            </select>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Enter email" name="email" [(ngModel)]="book.email">
+        </div>
+
+        <button type="submit" class="btn btn-success w-100">Book Now</button>
+
+        <div class="text-center mt-3">
+            <p class="mb-0">
+                if you are not register!!
+                <a routerLink="/clogin" class="text-decoration-none">Click here</a>
+            </p>
+        </div>
+    </form>
+</div>
